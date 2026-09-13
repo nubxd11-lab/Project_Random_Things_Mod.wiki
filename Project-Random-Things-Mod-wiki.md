@@ -6,9 +6,9 @@ Items:
 
 2. Sapphire Block: Found in caves, hardness: 6, resistance: 6, can be harvested with iron pickaxes or better material.
 
-3. Ruby Block: Found in caves, hardness: 4, resistance: 3, can be harvested with iron pickaxes or better material.
+3. Ruby Block: Found in caves, hardness: 4, resistance: 3, can be harvested with iron pickaxes or better material. Made on 9 rubies spread out in the 3x3.
 
-4. Ruby: I have not yet found the perfect source for the ruby :(  I will try to do it in the next few months since I have exams upcoming.
+4. Ruby: Made of a ruby block, returns 9 of them.
 
 5. Red Lego Block: Made from 9 rubber (also an added item, there is a way to craft it), hardness: 2, resistance: 2, causes half a heart of damage when walking and standing on it each second. When jumping and landing from above 0.2 blocks, the height which you are falling from times 0.75 heart + 1 more heart is the total landing damage.
 
@@ -59,30 +59,30 @@ Items:
 28. Mjölnir: Thor's hammer, summons lightning when right clicked to a block. Made from bottom 2 rows of 6 iron ingots and a stick at middle top. Deals 5 hearts of damage.
 
 29. Scoped Crossbow: Shoots TNT. TNT detonates on impact. Recipe below:
-[ ][     TNT      ][ ]
+[][TNT][]
 [clock][crossbow][repeater]
-[ ][redstone block][ ]
+[][redstone block][]
 
 30. MANPADS and MANPADS Ammo: Short form of Man-Portable Air-Defence System. It shoots MANPADS Ammo which has an explosive power level of 4.0. The MANPADS can help you track the target, but whether the ammo hits depends totally on your aim. MANPADS Ammo has a shapeless recipe, you will need an observer, redstone, firework rocket and a comparator.
 
 RECIPE FOR MANPADS:
 [diamond][glass][diamond]
 [comparator][iron block][repeater]
-[redstone lamp][iron block][ ]
+[redstone lamp][iron block][]
 
 
 31. Pistol and Bullet: Pistol has n aiming GUI like any other guns in shooting games with a scope. The bullet comes out from the pistol and deals 8 hearts of damage, strong enough to kill any mob. The bullet does not ignore gravity, so it flies like an arrow that will eventually fall onto the ground. Bullet is made from gold ingot at the top of the middle column, and 2 iron ingots below.
 
 RECIPE FOR PISTOL:
 [iron ingot][iron ingot][flint and steel]
-[ ][iron ingot][gunpowder]
-[ ][ ][stick]
+[][iron ingot][gunpowder]
+[][][stick]
 
 
 32. Radar: Can check a block radius of 16 blocks to see whether there are enemies. If there are enemies, there will be red bold capital letter warning appearing just above your inventory, saying "HOSTILE MOBS MEARBY!!!".
 
 RECIPE OF RADAR:
-[stick][ ][ ]
+[stick][][]
 [iron ingot][gold ingot][iron ingot]
 [iron ingot][iron ingot][iron ingot]
 
