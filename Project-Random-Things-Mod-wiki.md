@@ -1,5 +1,5 @@
 Welcome to the Project Random Things Mod wiki!
-Why download? Because our things are fun! There are things that no other Minecraft mods will make!
+Why download? Because our things are fun! We make what's on our minds but not what the trend is all about.
 
 Items:
 1. Bauxite Block: Found in caves, hardness: 3, resistance: 3, can be harvested with iron pickaxes or better material.
