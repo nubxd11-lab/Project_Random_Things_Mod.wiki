@@ -48,11 +48,11 @@ Items:
 
 23. Paracetamol Pill and Fatigue Effect: Made from 5 bone meal on 4 sugar next to each other vertically and horizontally. This causes the fatigue effect. The movement speed will decrease by 15% and attack speed will decrease by 20% when fatigue happens. Mining fatigue will also be applied.
 
-24. Drunk Goggles: Made from 8 rubber surrounding 1 glass pane. This goggle will give you Nausea II effect and also the Slowness effect when equipped and in main hand or off hand.
+24. Drunk Goggles: Made from 8 rubber surrounding 1 glass pane. This goggle will give you Nausea II effect and also the Slowness effect when equipped and in main hand or offhand.
 
-25. Night Vision Goggles: Made from 8 iron ingots surrounding 1 glass pane. Right-click to activate or disactivate night vision when equipped and in main hand or off hand. When not in them, the nigh vision will not be on even it is not disactivated when selected. When night vision is activated, night vision effect will be active and the vision will have a tint of green.
+25. Night Vision Goggles: Made from 8 iron ingots surrounding 1 glass pane. Right-click to activate or disactivate night vision when equipped and in main hand or offhand. When not in them, the nigh vision will not be on even it is not disactivated when selected. When night vision is activated, night vision effect will be active and the vision will have a tint of green.
 
-26. Ultra Torch: Made from 9 torches spread out in the 3x3. When equipped and is in main hand or off hand, there will be light emitting from the item at maximum brightness possible in Minecraft. When walking the light will follow the body.
+26. Ultra Torch: Made from 9 torches spread out in the 3x3. When equipped and is in main hand or offhand, there will be light emitting from the item at maximum brightness possible in Minecraft. When walking the light will follow the body.
 
 27. Dagger: Also a 3 block ranged weapon. However, this dagger has a higher attack speed compared to a sword and deals 2 hearts of damage each hit. Made from a iron ingot on a stick.
 
