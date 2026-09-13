@@ -59,29 +59,32 @@ Items:
 28. Mjölnir: Thor's hammer, summons lightning when right clicked to a block. Made from bottom 2 rows of 6 iron ingots and a stick at middle top. Deals 5 hearts of damage.
 
 29. Scoped Crossbow: Shoots TNT. TNT detonates on impact. Recipe below:
-[              ][     TNT      ][              ]
-[     clock    ][   crossbow   ][   repeater   ]
-[              ][redstone block][              ]
+[ ][     TNT      ][ ]
+[clock][crossbow][repeater]
+[ ][redstone block][ ]
 
 30. MANPADS and MANPADS Ammo: Short form of Man-Portable Air-Defence System. It shoots MANPADS Ammo which has an explosive power level of 4.0. The MANPADS can help you track the target, but whether the ammo hits depends totally on your aim. MANPADS Ammo has a shapeless recipe, you will need an observer, redstone, firework rocket and a comparator.
 
 RECIPE FOR MANPADS:
-[   diamond   ][    glass    ][   diamond   ]
-[  comparator ][ iron block  ][   repeater  ]
-[redstone lamp][ iron block  ][             ]
+[diamond][glass][diamond]
+[comparator][iron block][repeater]
+[redstone lamp][iron block][ ]
 
 
 31. Pistol and Bullet: Pistol has n aiming GUI like any other guns in shooting games with a scope. The bullet comes out from the pistol and deals 8 hearts of damage, strong enough to kill any mob. The bullet does not ignore gravity, so it flies like an arrow that will eventually fall onto the ground. Bullet is made from gold ingot at the top of the middle column, and 2 iron ingots below.
 
 RECIPE FOR PISTOL:
-[  iron ingot   ][  iron ingot   ][flint and steel]
-[               ][  iron ingot   ][   gun powder  ]
-[               ][               ][     stick     ]
+[iron ingot][iron ingot][flint and steel]
+[ ][iron ingot][gunpowder]
+[ ][ ][stick]
 
 
 32. Radar: Can check a block radius of 16 blocks to see whether there are enemies. If there are enemies, there will be red bold capital letter warning appearing just above your inventory, saying "HOSTILE MOBS MEARBY!!!".
 
 RECIPE OF RADAR:
-[   stick  ][          ][          ]
+[stick][ ][ ]
 [iron ingot][gold ingot][iron ingot]
 [iron ingot][iron ingot][iron ingot]
+
+
+Copyright (c) 2026 DevEclipse2 and nubxd11-lab. All rights reserved. Distribution of any portions or raw assets without explicit written permission is strictly prohibited. In case of distribution, all developers must be included in the credits.
